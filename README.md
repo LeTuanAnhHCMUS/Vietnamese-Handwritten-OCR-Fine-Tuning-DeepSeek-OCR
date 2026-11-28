@@ -1,8 +1,16 @@
 # Vietnamese Handwritten OCR with DeepSeek-OCR
-
 Parameter-efficient fine-tuning of DeepSeek-OCR for line-level Vietnamese handwriting recognition, using LoRA and the UIT_HWDB_line dataset.
 
 > **Scope of the results:** This repository documents one limited experiment. The fine-tuned model produced a catastrophic repetitive-generation outlier on the test set. The result with that sample excluded is reported separately and must not be read as the model's score on all test samples.
+
+## Tech Stack
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Transformers](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
+[![PEFT](https://img.shields.io/badge/PEFT-LoRA%20Fine--Tuning-FF9D00)](https://huggingface.co/docs/peft)
+[![Unsloth](https://img.shields.io/badge/Unsloth-Fine--Tuning-7B61FF)](https://unsloth.ai/)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
 ## Overview
 
